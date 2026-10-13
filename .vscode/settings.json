@@ -1,0 +1,8 @@
+{
+    // 반드시 true: false면 터미널이 아닌 출력창에서 실행돼서 input()이 동작하지 않음
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.clearPreviousOutput": true,
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000
+}

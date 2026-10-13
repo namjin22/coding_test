@@ -1,0 +1,31 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            // 현재 열린 파일을 input.txt를 표준 입력으로 넣어 실행 (Ctrl+Shift+B)
+            // PowerShell에는 '<' 리다이렉션이 없어서 Get-Content로 파이프 연결
+            // 앞의 인코딩 설정은 Windows PowerShell 5.1이 파이프 맨 앞에 UTF-8 BOM(﻿)을
+            // 붙여서 첫 줄이 int()에서 ValueError 나는 문제를 막기 위한 것 (BOM 없는 UTF-8로 고정)
+            "label": "Run current file with input.txt",
+            "type": "shell",
+            "command": "$OutputEncoding = [Console]::InputEncoding = [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false); $env:PYTHONUTF8 = '1'; Get-Content input.txt -Encoding UTF8 | python '${file}'",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "powershell.exe",
+                    "args": ["-NoProfile", "-Command"]
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
