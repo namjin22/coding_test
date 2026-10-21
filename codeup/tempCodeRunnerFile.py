@@ -1,3 +1,4 @@
 a, b = input().split()
-c = a**b
-print(c)
+a = int(a)
+b = int(b)
+print(a // b)
