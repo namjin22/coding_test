@@ -1,3 +1,3 @@
-a = input()
-a = ord(a)
-print(chr(a+1))
+a, b = input(int).split()
+c = a - b
+print(c)
