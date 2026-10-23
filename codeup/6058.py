@@ -1,0 +1,6 @@
+a, b = input().split()
+a = int(a)
+b = int(b)
+c = bool(a)
+d = bool(b)
+print(not c and not d)
