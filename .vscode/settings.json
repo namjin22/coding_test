@@ -1,6 +1,8 @@
 {
     // 반드시 true: false면 터미널이 아닌 출력창에서 실행돼서 input()이 동작하지 않음
     "code-runner.runInTerminal": true,
+    // 선택 영역만 실행해 임시 파일이 생기는 것을 방지하고 항상 파일 전체 실행
+    "code-runner.ignoreSelection": true,
     "code-runner.saveFileBeforeRun": true,
     "code-runner.clearPreviousOutput": true,
     "files.autoSave": "afterDelay",
