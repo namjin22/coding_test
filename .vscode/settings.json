@@ -5,6 +5,7 @@
     "code-runner.ignoreSelection": true,
     "code-runner.saveFileBeforeRun": true,
     "code-runner.clearPreviousOutput": true,
+    "editor.inlineSuggest.enabled": false,
     "files.autoSave": "afterDelay",
     "files.autoSaveDelay": 1000
 }
